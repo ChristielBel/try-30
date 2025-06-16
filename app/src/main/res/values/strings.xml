@@ -1,93 +1,93 @@
 <resources>
     <string name="app_name">try-30</string>
 
-    <string name="drawing_title">🎨 Drawing (🟡 Medium)</string>
+    <string name="drawing_title">🎨 Drawing</string>
     <string name="drawing_description">Express yourself through art! Draw with pencil, watercolor, or digital tools. It doesn’t matter if you have experience — just start. You can copy a famous painting or create something abstract.</string>
 
-    <string name="yoga_title">🧘 Yoga (🟢 Easy)</string>
+    <string name="yoga_title">🧘 Yoga</string>
     <string name="yoga_description">A practice for body and mind. Start with simple poses like Downward Dog or Child’s Pose. 15–20 minutes a day can improve flexibility and reduce stress.</string>
 
-    <string name="meditation_title">☁️ Meditation (🟢 Easy)</string>
+    <string name="meditation_title">☁️ Meditation</string>
     <string name="meditation_description">Spend 10 minutes a day calming your mind. Sit comfortably, close your eyes, and focus on your breath. Guided apps like Headspace or Insight Timer can help.</string>
 
-    <string name="calligraphy_title">✍️ Calligraphy (🟡 Medium)</string>
+    <string name="calligraphy_title">✍️ Calligraphy</string>
     <string name="calligraphy_description">The art of beautiful writing. Use a brush or pen to form letters in classic or modern style. Great for developing focus.</string>
 
-    <string name="pilates_title">💪 Pilates (🟡 Medium)</string>
+    <string name="pilates_title">💪 Pilates</string>
     <string name="pilates_description">Gentle but effective core exercises to improve posture and flexibility. Great for beginners too.</string>
 
-    <string name="running_title">🏃 Running / Walking (🟢 Easy)</string>
+    <string name="running_title">🏃 Running / Walking </string>
     <string name="running_description">Jog at a comfortable pace or go for a walk outdoors. 30 minutes a day can boost your energy.</string>
 
-    <string name="dance_title">💃 Dancing (🟡 Medium)</string>
+    <string name="dance_title">💃 Dancing</string>
     <string name="dance_description">Pick a style: Latin, hip-hop, ballet, or just freestyle to your favorite music. It’s fun and great cardio.</string>
 
-    <string name="cooking_title">🍳 Cooking (🟢 Easy)</string>
-    <string name="cooking_description">Try making a dish you've never cooked before: Pad Thai, ramen, tiramisu. Or learn a basic skill — like the perfect omelet.</string>
+    <string name="cooking_title">🍳 Cooking</string>
+    <string name="cooking_description">"Try making a dish you've never cooked before: Pad Thai, ramen, tiramisu. Or learn a basic skill — like the perfect omelet."</string>
 
-    <string name="music_title">🎵 Playing an Instrument (🔴 Hard)</string>
+    <string name="music_title">🎵 Playing an Instrument</string>
     <string name="music_description">Start with simple tunes on ukulele, piano, or guitar. Even 15 minutes a day will lead to progress.</string>
 
-    <string name="gardening_title">🌱 Gardening (🟢 Easy)</string>
+    <string name="gardening_title">🌱 Gardening</string>
     <string name="gardening_description">Plant flowers, herbs, or a mini garden on your windowsill. Take care of them and watch them grow.</string>
 
-    <string name="scrapbooking_title">📔 Scrapbooking (🟡 Medium)</string>
+    <string name="scrapbooking_title">📔 Scrapbooking</string>
     <string name="scrapbooking_description">Create an album with memorable photos, tickets, and notes. Decorate it with stickers, stamps, and doodles.</string>
 
-    <string name="handicraft_title">🧶 Handicrafts (Knitting/Embroidery) (🟡 Medium)</string>
-    <string name="handicraft_description">Knit a scarf or make a simple embroidery pattern. It's relaxing and improves fine motor skills.</string>
+    <string name="handicraft_title">🧶 Handicrafts (Knitting/Embroidery)</string>
+    <string name="handicraft_description">"Knit a scarf or make a simple embroidery pattern. It's relaxing and improves fine motor skills."</string>
 
-    <string name="photography_title">📸 Photography (🟡 Medium)</string>
+    <string name="photography_title">📸 Photography</string>
     <string name="photography_description">Use your phone or camera and experiment with angles and lighting. Try portrait, landscape, or macro shots.</string>
 
     <string name="swimming_title">🏊 Swimming (🟡 Medium)</string>
-    <string name="swimming_description">Swim in a pool or open water. It's a full-body workout that’s easy on the joints.</string>
+    <string name="swimming_description">"Swim in a pool or open water. It's a full-body workout that’s easy on the joints."</string>
 
-    <string name="boardgames_title">♟️ Board Games / Chess (🟢 Easy)</string>
+    <string name="boardgames_title">♟️ Board Games / Chess</string>
     <string name="boardgames_description">Gather friends for Monopoly or learn to play chess — it trains strategic thinking.</string>
 
-    <string name="podcast_title">🎙️ Podcast / Audiobook (🟢 Easy)</string>
+    <string name="podcast_title">🎙️ Podcast / Audiobook</string>
     <string name="podcast_description">Record a 5-minute podcast or listen to an audiobook instead of music during your commute.</string>
 
-    <string name="mandala_title">🌀 Mandala Drawing (🟢 Easy)</string>
+    <string name="mandala_title">🌀 Mandala Drawing</string>
     <string name="mandala_description">Create symmetrical circular patterns. It’s a meditative practice that helps you focus.</string>
 
-    <string name="tennis_title">🎾 Tennis (🔴 Hard)</string>
+    <string name="tennis_title">🎾 Tennis</string>
     <string name="tennis_description">Take a lesson or play with friends. Tennis builds agility and endurance.</string>
 
-    <string name="hiking_title">🌲 Hiking (🟡 Medium)</string>
+    <string name="hiking_title">🌲 Hiking</string>
     <string name="hiking_description">Go for a day hike in the woods or mountains. Enjoy nature and fresh air.</string>
 
-    <string name="origami_title">🏮 Origami (🟡 Medium)</string>
+    <string name="origami_title">🏮 Origami</string>
     <string name="origami_description">Fold paper figures: a crane, flower, or box. It develops spatial thinking.</string>
 
-    <string name="astrology_title">✨ Astrology / Numerology (🟢 Easy)</string>
+    <string name="astrology_title">✨ Astrology / Numerology</string>
     <string name="astrology_description">Explore your horoscope or numerology chart. Try forecasting your day with the stars.</string>
 
-    <string name="pottery_title">🏺 Pottery (🔴 Hard)</string>
+    <string name="pottery_title">🏺 Pottery</string>
     <string name="pottery_description">Shape cups or vases from clay — by wheel or hand. A very therapeutic craft.</string>
 
-    <string name="journaling_title">📖 Journaling (🟢 Easy)</string>
+    <string name="journaling_title">📖 Journaling</string>
     <string name="journaling_description">Write down your thoughts, ideas, or daily gratitude. Helps you understand yourself better.</string>
 
-    <string name="sign_language_title">🤟 Sign Language (🔴 Hard)</string>
+    <string name="sign_language_title">🤟 Sign Language</string>
     <string name="sign_language_description">Learn the alphabet and 10 basic phrases in sign language. A useful communication skill.</string>
 
-    <string name="macrame_title">🧵 Macrame (🟡 Medium)</string>
+    <string name="macrame_title">🧵 Macrame</string>
     <string name="macrame_description">Make a plant hanger or bracelet while mastering knots and weaving techniques.</string>
 
-    <string name="floristry_title">💐 Floristry (🟡 Medium)</string>
+    <string name="floristry_title">💐 Floristry</string>
     <string name="floristry_description">Create a bouquet or arrangement with fresh or dried flowers. Learn to combine colors and shapes.</string>
 
-    <string name="soapmaking_title">🧼 Soap Making (🟡 Medium)</string>
+    <string name="soapmaking_title">🧼 Soap Making</string>
     <string name="soapmaking_description">Make fragrant soap with herbs and oils. A great handmade gift idea.</string>
 
-    <string name="badminton_title">🏸 Badminton (🟡 Medium)</string>
+    <string name="badminton_title">🏸 Badminton</string>
     <string name="badminton_description">Play in the park or on a court. Fun and great for coordination.</string>
 
-    <string name="speedreading_title">📚 Speed Reading (🔴 Hard)</string>
+    <string name="speedreading_title">📚 Speed Reading</string>
     <string name="speedreading_description">Practice reading faster while keeping comprehension. Start with simple drills.</string>
 
-    <string name="singing_title">🎤 Singing / Vocal Practice (🟡 Medium)</string>
+    <string name="singing_title">🎤 Singing / Vocal Practice</string>
     <string name="singing_description">Sing your favorite songs or do warm-up exercises to train your voice.</string>
 </resources>
