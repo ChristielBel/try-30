@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">try-30</string>
+    <string name="app_name">Try 30</string>
 
     <string name="drawing_title">🎨 Drawing</string>
     <string name="drawing_description">Express yourself through art! Draw with pencil, watercolor, or digital tools. It doesn’t matter if you have experience — just start. You can copy a famous painting or create something abstract.</string>
@@ -40,7 +40,7 @@
     <string name="photography_title">📸 Photography</string>
     <string name="photography_description">Use your phone or camera and experiment with angles and lighting. Try portrait, landscape, or macro shots.</string>
 
-    <string name="swimming_title">🏊 Swimming (🟡 Medium)</string>
+    <string name="swimming_title">🏊 Swimming</string>
     <string name="swimming_description">"Swim in a pool or open water. It's a full-body workout that’s easy on the joints."</string>
 
     <string name="boardgames_title">♟️ Board Games / Chess</string>
