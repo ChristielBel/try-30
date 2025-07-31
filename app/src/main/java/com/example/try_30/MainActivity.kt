@@ -5,7 +5,10 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.systemBars
 import androidx.compose.material3.CenterAlignedTopAppBar
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
@@ -42,10 +45,16 @@ class MainActivity : ComponentActivity() {
 fun Try30App() {
     Scaffold(
         modifier = Modifier.fillMaxSize(),
-        topBar = { TopAppBar() }
-    ) {
+        topBar = { TopAppBar() },
+        contentWindowInsets = WindowInsets.systemBars
+    ) { innerPadding ->
         val activities = ActivityRepository.activities
-        ActivityList(activities = activities, contentPadding = it)
+        TreasureMap(
+            activities = activities,
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(innerPadding)
+        )
     }
 }
 

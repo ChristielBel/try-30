@@ -8,7 +8,8 @@ data class Activity(
     @StringRes val title: Int,
     @StringRes val description: Int,
     val difficulty: Difficulty,
-    @DrawableRes val icon: Int
+    @DrawableRes val icon: Int,
+    val isCompleted: Boolean = false
 )
 
 object ActivityRepository {
