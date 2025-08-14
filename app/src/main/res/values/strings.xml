@@ -1,5 +1,8 @@
 <resources>
     <string name="app_name">Try 30</string>
+    <string name="start">Start</string>
+    <string name="completed">Completed</string>
+    <string name="complete">Complete</string>
 
     <string name="drawing_title">🎨 Drawing</string>
     <string name="drawing_description">Express yourself through art! Draw with pencil, watercolor, or digital tools. It doesn’t matter if you have experience — just start. You can copy a famous painting or create something abstract.</string>
