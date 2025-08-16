@@ -21,3 +21,8 @@ Try30 — это компактное Android-приложение на Jetpack 
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/user-attachments/assets/90226b63-bdd9-4879-a248-b13b8c295f95" alt="screenshot" width="300"/>
 </p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/223e433a-9565-4f3a-8447-a2b8da1d7c89" alt="screenshot" width="300"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/885174cc-886e-4b1d-ac13-9e481b3ce100" alt="screenshot" width="300"/>
+</p>
